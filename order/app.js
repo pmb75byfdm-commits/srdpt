@@ -327,11 +327,13 @@
   }
 
   product.addEventListener('change', function () {
+    setError(product, productErr, '');
     syncCustom();
     if (product.value === 'custom') { try { productCustom.focus(); } catch (e) {} }
     renderPreview();
   });
   size.addEventListener('change', function () {
+    setError(size, sizeErr, '');
     syncCustom();
     if (size.value === 'custom') { try { sizeCustom.focus(); } catch (e) {} }
     renderPreview();

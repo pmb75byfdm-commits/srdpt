@@ -70,7 +70,7 @@ sup{font-size:.42em;vertical-align:super;line-height:0;letter-spacing:0}
 
 /* ---------- Header ---------- */
 .o-hdr{
-  position:sticky;top:0;z-index:50;
+  position:relative;z-index:50;
   background:rgba(246,244,239,.9);
   -webkit-backdrop-filter:saturate(140%) blur(14px);
   backdrop-filter:saturate(140%) blur(14px);
@@ -79,7 +79,7 @@ sup{font-size:.42em;vertical-align:super;line-height:0;letter-spacing:0}
 .o-hdr-inner{
   height:var(--hdr);padding:0 var(--pad);
   display:flex;align-items:center;justify-content:space-between;gap:16px;
-  max-width:680px;margin:0 auto;
+  max-width:720px;margin:0 auto;
 }
 .o-brand{display:inline-flex;align-items:center;gap:8px;font-size:18px;font-weight:500;color:var(--ink);line-height:1;letter-spacing:-.02em}
 .o-brand img{width:18px;height:auto}
@@ -88,7 +88,7 @@ sup{font-size:.42em;vertical-align:super;line-height:0;letter-spacing:0}
 .o-back:hover{color:var(--ink)}
 
 /* ---------- Layout ---------- */
-.o-main{max-width:680px;margin:0 auto;padding:clamp(26px,5vw,44px) var(--pad) clamp(48px,8vw,80px)}
+.o-main{max-width:720px;margin:0 auto;padding:clamp(26px,5vw,44px) var(--pad) clamp(48px,8vw,80px)}
 
 .o-head{border-top:1px solid var(--line);padding-top:14px}
 .o-eyebrow{font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--sage-deep);font-weight:500}
@@ -255,7 +255,7 @@ sup{font-size:.42em;vertical-align:super;line-height:0;letter-spacing:0}
 
 @media (min-width:760px){
   :root{--hdr:64px}
-  .o-main{padding-top:52px}
+  .o-main{padding-top:56px}
   .o-title{font-size:clamp(64px,6vw,76px)}
   .o-lead{font-size:14px}
   .o-field{padding-bottom:24px}
