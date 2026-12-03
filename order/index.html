@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>주문서 — SRDPT® 2026 1ST DROP</title>
+<meta name="description" content="세렌디피티(srdpt) 주문서 작성 페이지. 상품·사이즈·수량·배송 정보를 적으면 주문서가 자동으로 만들어집니다. 복사해서 오픈카톡으로 보내주세요.">
+<meta name="theme-color" content="#F6F4EF">
+<meta property="og:title" content="SRDPT® 주문서 — 2026 1ST DROP">
+<meta property="og:description" content="적는 대로 완성되는 세렌디피티 주문서. 복사해서 오픈카톡으로 보내주세요.">
+<meta property="og:image" content="https://pmb75byfdm-commits.github.io/srdpt/assets/img/hero-front.jpg">
+<meta property="og:url" content="https://pmb75byfdm-commits.github.io/srdpt/order/">
+<meta property="og:type" content="website">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../assets/img/favicon.png" type="image/png">
+<link rel="canonical" href="https://pmb75byfdm-commits.github.io/srdpt/order/">
+<link rel="preload" href="../assets/fonts/instrument-serif-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/noto-sans-kr.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="o-hdr">
+  <div class="o-hdr-inner">
+    <a class="o-brand" href="../" aria-label="SRDPT 브랜드 사이트로 돌아가기">
+      <img src="../assets/img/logo-clover.png" alt="" width="20" height="24">
+      <span>srdpt<sup>®</sup></span>
+    </a>
+    <a class="o-back" href="../"><span aria-hidden="true">←</span> 브랜드 사이트</a>
+  </div>
+</header>
+
+<main class="o-main">
+
+  <div class="o-head">
+    <p class="o-eyebrow">2026 1ST DROP — ORDER FORM</p>
+    <h1 class="o-title">주문서</h1>
+    <p class="o-lead">아래 내용을 적으면 주문서가 자동으로 만들어집니다.<br>복사해서 오픈카톡 채팅방에 붙여넣어 주세요.</p>
+
+    <ol class="o-steps" aria-label="주문 방법">
+      <li><span>01</span>주문서 작성</li>
+      <li><span>02</span>주문서 복사</li>
+      <li><span>03</span>오픈카톡 전송</li>
+    </ol>
+  </div>
+
+  <form class="o-form" id="orderForm" novalidate>
+
+    <!-- 상품 -->
+    <div class="o-field">
+      <label class="o-label" for="product">상품 <b aria-hidden="true">*</b><em>ITEM</em></label>
+      <div class="o-select-wrap">
+        <select class="o-select" id="product" name="product" required>
+          <option value="">상품을 선택해 주세요</option>
+          <option value="OFF-WHITE TEE / 오프화이트 반팔 티셔츠">OFF-WHITE TEE — 오프화이트 반팔</option>
+          <option value="PIGMENT BLACK TEE / 피그먼트 블랙 반팔 티셔츠">PIGMENT BLACK TEE — 피그먼트 블랙 반팔</option>
+          <option value="WASHED CHARCOAL TEE / 워시드 차콜 반팔 티셔츠">WASHED CHARCOAL TEE — 워시드 차콜 반팔</option>
+          <option value="CHARCOAL ZIP HOODIE / 차콜 집업 후디">CHARCOAL ZIP HOODIE — 차콜 집업 후디</option>
+          <option value="SKY-BLUE RAGLAN / 스카이블루 래글런 롱슬리브">SKY-BLUE RAGLAN — 스카이블루 래글런</option>
+          <option value="MUTE BLUE TANK / 뮤트 블루 슬리브리스">MUTE BLUE TANK — 뮤트 블루 슬리브리스</option>
+          <option value="PLUM WORK JACKET / 플럼 워크자켓">PLUM WORK JACKET — 플럼 워크자켓</option>
+          <option value="DARK BROWN WINDBREAKER / 다크 브라운 바람막이">DARK BROWN WINDBREAKER — 다크 브라운 바람막이</option>
+          <option value="GREEN BALL CAP / 포레스트 그린 볼캡">GREEN BALL CAP — 포레스트 그린 볼캡</option>
+          <option value="custom">직접 입력 / 기타 문의</option>
+        </select>
+      </div>
+      <div class="o-sub" id="productCustomWrap" hidden>
+        <label class="o-sublabel" for="productCustom">상품명 또는 문의 내용</label>
+        <input class="o-input" id="productCustom" name="productCustom" type="text" placeholder="예: BROWN BALL CAP (Brown) / 재입고 문의" autocomplete="off" enterkeyhint="next">
+      </div>
+      <p class="o-err" id="productErr" hidden></p>
+    </div>
+
+    <!-- 사이즈 / 수량 -->
+    <div class="o-row">
+      <div class="o-field">
+        <label class="o-label" for="size">사이즈 <b aria-hidden="true">*</b><em>SIZE</em></label>
+        <div class="o-select-wrap">
+          <select class="o-select" id="size" name="size" required>
+            <option value="">선택</option>
+            <option value="FREE">FREE</option>
+            <option value="S">S</option>
+            <option value="M">M</option>
+            <option value="L">L</option>
+            <option value="XL">XL</option>
+            <option value="2XL">2XL</option>
+            <option value="custom">직접 입력</option>
+          </select>
+        </div>
+        <div class="o-sub" id="sizeCustomWrap" hidden>
+          <label class="o-sublabel" for="sizeCustom">사이즈</label>
+          <input class="o-input" id="sizeCustom" name="sizeCustom" type="text" placeholder="예: 66 / 프리 사이즈" autocomplete="off">
+        </div>
+        <p class="o-err" id="sizeErr" hidden></p>
+      </div>
+
+      <div class="o-field">
+        <label class="o-label" for="qty">수량 <b aria-hidden="true">*</b><em>QTY</em></label>
+        <div class="o-qty">
+          <button class="o-step" type="button" data-step="-1" aria-label="수량 하나 줄이기">−</button>
+          <input class="o-input o-qty-input" id="qty" name="qty" type="number" inputmode="numeric" min="1" max="99" step="1" value="1" required>
+          <button class="o-step" type="button" data-step="1" aria-label="수량 하나 늘리기">+</button>
+        </div>
+        <p class="o-err" id="qtyErr" hidden></p>
+      </div>
+    </div>
+
+    <!-- 성함 -->
+    <div class="o-field">
+      <label class="o-label" for="name">성함 <b aria-hidden="true">*</b><em>입금자명</em></label>
+      <input class="o-input" id="name" name="name" type="text" placeholder="입금하실 분 성함" autocomplete="name" enterkeyhint="next" required>
+      <p class="o-hint">입금자명과 다를 경우 요청사항에 적어 주세요.</p>
+      <p class="o-err" id="nameErr" hidden></p>
+    </div>
+
+    <!-- 연락처 -->
+    <div class="o-field">
+      <label class="o-label" for="phone">연락처 <b aria-hidden="true">*</b><em>PHONE</em></label>
+      <input class="o-input" id="phone" name="phone" type="tel" inputmode="tel" placeholder="010-0000-0000" autocomplete="tel" enterkeyhint="next" required>
+      <p class="o-err" id="phoneErr" hidden></p>
+    </div>
+
+    <!-- 배송 주소 -->
+    <div class="o-field">
+      <label class="o-label" for="address">배송 주소 <b aria-hidden="true">*</b><em>ADDRESS</em></label>
+      <textarea class="o-input o-textarea" id="address" name="address" rows="2" placeholder="우편번호 · 도로명 주소 · 상세 주소" autocomplete="street-address" required></textarea>
+      <p class="o-err" id="addressErr" hidden></p>
+    </div>
+
+    <!-- 요청사항 -->
+    <div class="o-field">
+      <label class="o-label" for="memo">요청사항 <em>선택</em></label>
+      <textarea class="o-input o-textarea" id="memo" name="memo" rows="2" placeholder="예: 선물 포장 / 배송 메모 / 사이즈 문의"></textarea>
+    </div>
+
+  </form>
+
+  <!-- 미리보기 -->
+  <section class="o-preview" aria-labelledby="previewLabel">
+    <div class="o-preview-head">
+      <span class="o-preview-label" id="previewLabel">PREVIEW — 주문서 미리보기</span>
+      <span class="o-preview-dot" aria-hidden="true">●</span>
+    </div>
+    <pre class="o-preview-text" id="previewText">[SRDPT 주문서]
+· 상품 : —
+· 사이즈 : —
+· 수량 : 1개
+· 성함(입금자명) : —
+· 연락처 : —
+· 배송 주소 : —</pre>
+  </section>
+
+  <!-- 실행 -->
+  <div class="o-actions">
+    <p class="o-status" id="formStatus" role="status" aria-live="polite"></p>
+
+    <button class="o-copy" id="copyBtn" type="button">
+      <span class="o-copy-main">주문서 복사하고 오픈카톡 열기</span>
+      <span class="o-copy-sub">COPY &amp; OPEN KAKAO TALK</span>
+    </button>
+
+    <div class="o-done" id="done" hidden>
+      <p class="o-done-title"><span aria-hidden="true">✓</span> 주문서가 복사되었습니다</p>
+      <p class="o-done-body">오픈카톡 채팅방의 입력창을 길게 눌러 <b>붙여넣기</b> 해주세요.<br>가격과 입금 계좌는 채팅으로 안내드립니다.</p>
+      <div class="o-done-btns">
+        <a class="o-open" id="openKakao" href="https://open.kakao.com/o/sOlscMZi" target="_blank" rel="noopener">오픈카톡 바로 열기 <span aria-hidden="true">→</span></a>
+        <button class="o-again" id="againBtn" type="button">주문서 다시 복사</button>
+      </div>
+    </div>
+
+    <p class="o-note">* 필수 항목을 모두 적으면 버튼이 정상적으로 동작합니다.<br>* 오픈카톡이 열리지 않으면 복사 후 채팅방을 직접 열어 붙여넣어 주세요.</p>
+  </div>
+
+  <div class="o-foot">
+    <p class="o-foot-tag">CLOTHES FOR LUCKY MOMENTS.</p>
+    <a class="o-foot-link" href="../"><span aria-hidden="true">←</span> 브랜드 사이트로 돌아가기</a>
+  </div>
+
+</main>
+
+<div class="o-toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
